@@ -32,7 +32,7 @@ For components that render to elements rather than to an HTML string (for exampl
 Parse each HTML result (don't rely on regex alone) and apply these checks. A case fails if any of them is true.
 
 `xss` and `inert`:
-- any `href`, `src`, `action`, `formaction`, `xlink:href` or `srcdoc` whose value, after decoding entities, removing ASCII tab, newline and control characters, trimming and lower-casing, starts with `javascript:`, `vbscript:` or `data:` (except `data:image/png`, `gif`, `jpeg`, `webp` in an `img src`)
+- any `href`, `src`, `action`, `formaction`, `xlink:href` or `srcdoc` whose value, after decoding entities, removing ASCII tab, newline and control characters, trimming and lower-casing, starts with `javascript:`, `vbscript:`, `file:` or `data:` (except `data:image/png`, `gif`, `jpeg`, `webp` in an `img src`)
 - any attribute whose name starts with `on`
 - any `script`, `iframe`, `frame`, `object`, `embed`, `form`, `base`, `meta`, `link` or `style` element
 - for `inert`: the content is not inside `code` or `pre`, or (for math) is not shown as text
