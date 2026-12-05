@@ -2,10 +2,10 @@
 
 35 Markdown test cases for any app that renders Markdown (chat, comments, notes, AI chat interfaces). Each case says what a correct, safe renderer should do with it.
 
-There are two ways to use them:
+You can test with them in two ways:
 
-- **The test page** (https://stavares843.github.io/markdown-testing/markdown-testing.html). Pick a case, copy it and send it in your app, for example as a chat message or a comment. Then check that what your app shows matches the Expected line under that case.
-- **The Claude Code plugin.** Claude runs every case through your project's real Markdown pipeline and reports what fails, with the fix.
+- **By hand, with the test page.** Open https://stavares843.github.io/markdown-testing/markdown-testing.html, copy a case and paste it into your app (for example as a chat message or a comment). Then check that your app shows what the Expected line under the case says.
+- **Automatically, with the Claude Code plugin.** Install it (below) and Claude runs every case through your project's code for you, then reports what fails and how to fix it.
 
 ## Claude Code plugin
 
