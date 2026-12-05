@@ -4,7 +4,7 @@
 
 There are two ways to use them:
 
-- **The page.** Copy a case, paste it into your app and compare the result: https://stavares843.github.io/markdown-testing/markdown-testing.html
+- **The test page** (https://stavares843.github.io/markdown-testing/markdown-testing.html). Pick a case, copy it and send it in your app, for example as a chat message or a comment. Then check that what your app shows matches the Expected line under that case.
 - **The Claude Code plugin.** Claude runs every case through your project's real Markdown pipeline and reports what fails, with the fix.
 
 ## Claude Code plugin
