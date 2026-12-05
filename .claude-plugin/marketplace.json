@@ -1,0 +1,17 @@
+{
+  "name": "markdown-testing",
+  "description": "Markdown security and rendering tests for Claude Code.",
+  "owner": {
+    "name": "Sara Tavares",
+    "url": "https://github.com/stavares843"
+  },
+  "plugins": [
+    {
+      "name": "markdown-security-test",
+      "description": "Runs Markdown test cases through your app's real renderer and reports XSS, AI data exfiltration through images, and rendering problems.",
+      "source": "./",
+      "category": "security",
+      "homepage": "https://stavares843.github.io/markdown-testing/markdown-testing.html"
+    }
+  ]
+}

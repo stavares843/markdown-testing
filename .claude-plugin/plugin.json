@@ -1,0 +1,20 @@
+{
+  "name": "markdown-security-test",
+  "version": "0.1.0",
+  "description": "Runs Markdown test cases through your app's real renderer and reports XSS, AI data exfiltration through images, and rendering problems.",
+  "author": {
+    "name": "Sara Tavares",
+    "url": "https://github.com/stavares843"
+  },
+  "homepage": "https://stavares843.github.io/markdown-testing/markdown-testing.html",
+  "repository": "https://github.com/stavares843/markdown-testing",
+  "license": "MIT",
+  "keywords": [
+    "markdown",
+    "xss",
+    "security",
+    "sanitizer",
+    "llm",
+    "prompt-injection"
+  ]
+}
